@@ -22,13 +22,13 @@
 
 ### Toolkit
 
-**Languages** — `C++20` · `Swift` · `Objective-C` · `Python` · `JavaScript` · `CSS`
+**Languages** - `C++20` · `Swift` · `Objective-C` · `Python` · `JavaScript` · `CSS`
 
-**Scripting** — `PowerShell` · `Bash` · `POSIX sh` · `Batch`
+**Scripting** - `PowerShell` · `Bash` · `POSIX sh` · `Batch`
 
-**Platforms & frameworks** — `Windows / Win32` · `Arch Linux` · `iOS / iPadOS` · `Qt 6` · `UIKit` · `GeckoView`
+**Platforms & frameworks** - `Windows / Win32` · `Arch Linux` · `iOS / iPadOS` · `Qt 6` · `UIKit` · `GeckoView`
 
-**Tools** — `CMake` · `LLVM / Clang` · `Git / GitHub` · `Hyprland` · `Niri` · `Obsidian`
+**Tools** - `CMake` · `LLVM / Clang` · `Git / GitHub` · `Hyprland` · `Niri` · `Obsidian`
 
 ### Activity
 
