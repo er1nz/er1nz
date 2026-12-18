@@ -16,9 +16,8 @@
 
 | Repository | What it is |
 | :--- | :--- |
-| [**AniPad**](https://github.com/er1nz/AniPad) | An unofficial AnimeLib wrapper for iPad, based on Reynard and Gecko. |
+| [**AniPad**](https://github.com/er1nz/AniPad) | An unofficial AnimeLib wrapper for iOS, based on Reynard and Gecko. |
 | [**CS2 Utility**](https://github.com/er1nz/CS2-UTILITY) | Windows scripts for CS2 configuration, cache cleanup and system tweaks. |
-| [**Hyprland dots**](https://github.com/er1nz/hyprland-dots) | My old Linux desktop setup and configuration files. |
 | [**Firefox user.js**](https://github.com/er1nz/er1nz_firefox-user.js) | Personal browser tweaks based on Betterfox. |
 
 ### Toolkit
