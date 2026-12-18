@@ -12,7 +12,7 @@
   <a href="https://t.me/qqer1nz">Telegram (RU)</a>
 </p>
 
-### Projects
+### Active Projects
 
 | Repository | What it is |
 | :--- | :--- |
