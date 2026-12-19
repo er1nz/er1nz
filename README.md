@@ -9,14 +9,14 @@
 <p align="center">
   <a href="https://guns.lol/er1nz">guns.lol</a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/qqer1nz">Telegram (RUS)</a>
+  <a href="https://t.me/qqer1nz">Telegram (Russian)</a>
 </p>
 
 ### Active Projects
 
 | Repository | What it is |
 | :--- | :--- |
-| [**AniPad**](https://github.com/er1nz/AniPad) | An unofficial AnimeLib wrapper for iOS, based on Reynard and Gecko (RUS). |
+| [**AniPad**](https://github.com/er1nz/AniPad) | An unofficial AnimeLib wrapper for iOS, based on Reynard and Gecko (RU). |
 | [**CS2 Utility**](https://github.com/er1nz/CS2-UTILITY) | Windows scripts for CS2 configuration, cache cleanup and system tweaks. |
 | [**Firefox user.js**](https://github.com/er1nz/er1nz_firefox-user.js) | Personal browser tweaks based on Betterfox. |
 
