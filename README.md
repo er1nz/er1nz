@@ -16,6 +16,7 @@
 
 | Repository | What it is |
 | :--- | :--- |
+| [**AIMP - Lux in Tenebris**](https://github.com/er1nz/AIMP-Lux-in-Tenebris) | An AIMP skin for Windows with eight scenes featuring artwork from Imperial Circus Dead Decadence and Vermillion-D Alice Syndrome. |
 | [**AniPad**](https://github.com/er1nz/AniPad) | An unofficial AnimeLib wrapper for iOS, based on Reynard and Gecko (RU). |
 | [**CS2 Utility**](https://github.com/er1nz/CS2-UTILITY) | Windows scripts for CS2 configuration, cache cleanup and system tweaks. |
 | [**Firefox user.js**](https://github.com/er1nz/er1nz_firefox-user.js) | Personal browser tweaks based on Betterfox. |
