@@ -31,8 +31,6 @@
 
 **Tools** - `CMake` · `LLVM / Clang` · `Git / GitHub` · `Hyprland` · `Niri` · `Obsidian`
 
-### Activity
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/er1nz/er1nz/output/github-snake-dark.svg">
